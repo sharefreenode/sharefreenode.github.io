@@ -314,9 +314,9 @@ A：可关注V2EX、Telegram等社群查看“口碑机场”榜单，选择低�
         Potatso Lite 更新频率较低，在新版本 iOS 上可能出现兼容性问题。若遇到无法连接或闪退情况，建议升级至其他活跃维护的客户端如 Shadowrocket 或 Quantumult X。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>PassWall2 如何结合策略组实现自动节点切换？</h5></div>
+    <div class="panel-heading"><h5>Potatso Lite 如何结合手动节点选择优化访问？</h5></div>
     <div class="panel-body">
-        PassWall2 会定期测试节点延迟和丢包率，结合策略组自动切换到最优节点。无需手动干预即可保证网页、视频和游戏流量高速稳定访问，优化整体网络体验。<hr />    </div>
+        用户可根据网络延迟和用途手动切换节点，选择最优节点处理不同流量。虽然不支持自动更新，但在节点不稳定或特定需求下可以灵活调整，提高访问效率。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Matsuri 节点延迟排序可以自动切换吗？</h5></div>
@@ -324,14 +324,9 @@ A：可关注V2EX、Telegram等社群查看“口碑机场”榜单，选择低�
         Matsuri 会定期测速节点延迟，结合策略组，可自动选择延迟最低的节点处理流量。这样用户无需手动切换节点，就能保持访问速度和稳定性，优化网络体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>V2Ray 的 TLS 配置如何增强抗封锁能力？</h5></div>
+    <div class="panel-heading"><h5>Matsuri 的节点测速结果能影响策略组吗？</h5></div>
     <div class="panel-body">
-        TLS 配置可将流量伪装成正常 HTTPS 请求，隐藏真实数据特征。结合域名伪装、WebSocket 或 QUIC 等传输方式，可有效绕过封锁，提高节点长期可用性和连接稳定性。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Sing-box 支持哪些类型的分流规则？</h5></div>
-    <div class="panel-body">
-        Sing-box 支持域名、IP、端口、协议类型、用户标签等多种分流规则。结合策略组，可实现精细化流量管理，满足视频加速、广告屏蔽和游戏优化等多样化需求。<hr />    </div>
+        可以。Matsuri 会将延迟最低的节点自动标记为优先节点，结合策略组，程序会优先选择最佳节点处理流量，保证访问速度和连接稳定性。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Matsuri 节点排序如何提高视频播放流畅性？</h5></div>
@@ -339,24 +334,29 @@ A：可关注V2EX、Telegram等社群查看“口碑机场”榜单，选择低�
         Matsuri 会测速节点延迟，并结合策略组自动选择延迟低、稳定性高的节点处理视频流量。减少缓冲和卡顿，保证在线视频播放顺畅，提高整体网络体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Hiddify Next 的主要用途是什么？</h5></div>
-    <div class="panel-body">
-        Hiddify Next 是 Hiddify 系列的新版本，集成了 VLESS、Trojan、Reality 等新型协议支持。它为用户提供一站式代理配置与分享功能，适合初学者快速上手使用。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Potatso Lite 如何结合手动节点选择优化访问？</h5></div>
-    <div class="panel-body">
-        用户可根据网络延迟和用途手动切换节点，选择最优节点处理不同流量。虽然不支持自动更新，但在节点不稳定或特定需求下可以灵活调整，提高访问效率。<hr />    </div>
-</div>
-<div class="panel panel-default">
     <div class="panel-heading"><h5>SSR 是什么？它与 Shadowsocks 有何不同？</h5></div>
     <div class="panel-body">
         SSR（ShadowsocksR）是 Shadowsocks 的增强版本，增加了多种混淆与加密方式，提高了抗封锁能力。与原版相比，SSR 的兼容性更强，但目前已停止维护，许多用户正逐渐迁移到更先进的 V2Ray 或 Trojan 协议上。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Matsuri 的节点测速结果能影响策略组吗？</h5></div>
+    <div class="panel-heading"><h5>Hiddify Next 的主要用途是什么？</h5></div>
     <div class="panel-body">
-        可以。Matsuri 会将延迟最低的节点自动标记为优先节点，结合策略组，程序会优先选择最佳节点处理流量，保证访问速度和连接稳定性。    </div>
+        Hiddify Next 是 Hiddify 系列的新版本，集成了 VLESS、Trojan、Reality 等新型协议支持。它为用户提供一站式代理配置与分享功能，适合初学者快速上手使用。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>Sing-box 支持哪些类型的分流规则？</h5></div>
+    <div class="panel-body">
+        Sing-box 支持域名、IP、端口、协议类型、用户标签等多种分流规则。结合策略组，可实现精细化流量管理，满足视频加速、广告屏蔽和游戏优化等多样化需求。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>PassWall2 如何结合策略组实现自动节点切换？</h5></div>
+    <div class="panel-body">
+        PassWall2 会定期测试节点延迟和丢包率，结合策略组自动切换到最优节点。无需手动干预即可保证网页、视频和游戏流量高速稳定访问，优化整体网络体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>V2Ray 的 TLS 配置如何增强抗封锁能力？</h5></div>
+    <div class="panel-body">
+        TLS 配置可将流量伪装成正常 HTTPS 请求，隐藏真实数据特征。结合域名伪装、WebSocket 或 QUIC 等传输方式，可有效绕过封锁，提高节点长期可用性和连接稳定性。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -407,16 +407,16 @@ A：可关注V2EX、Telegram等社群查看“口碑机场”榜单，选择低�
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/2026-9-12-clash-v2ray-ss-ssr.htm" title="9月12日20.2M/S|V2ray节点/Singbox节点/Clash节点/SSR节点/Shadowrocket节点/Trojan节点免费节点每天更新订阅链接，代理机场推荐">9月12日20.2M/S|V2ray节点/Singbox节点/Clash节点/SSR节点/Shadowrocket节点/Trojan节点免费节点每天更新订阅链接，代理机场推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-4-free-v2ray.htm" title="10月4日22.6M/S|V2ray节点/Clash节点/Trojan节点/Singbox节点/Shadowrocket节点/SSR节点免费节点每天更新订阅链接，代理机场推荐">10月4日22.6M/S|V2ray节点/Clash节点/Trojan节点/Singbox节点/Shadowrocket节点/SSR节点免费节点每天更新订阅链接，代理机场推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-ssr-node-2026-9-7.htm" title="9月7日18.9M/S|Shadowrocket节点/SSR节点/V2ray节点/Clash节点/Singbox节点/Trojan节点免费节点每天更新订阅链接，代理机场推荐">9月7日18.9M/S|Shadowrocket节点/SSR节点/V2ray节点/Clash节点/Singbox节点/Trojan节点免费节点每天更新订阅链接，代理机场推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/shadowrocket-node-2026-10-9.htm" title="10月9日21.7M/S|SSR节点/Clash节点/Shadowrocket节点/Singbox节点/V2ray节点/Trojan节点免费节点每天更新订阅链接，代理机场推荐">10月9日21.7M/S|SSR节点/Clash节点/Shadowrocket节点/Singbox节点/V2ray节点/Trojan节点免费节点每天更新订阅链接，代理机场推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-9-14-free-ssr-subscribe.htm" title="9月14日23M/S|Trojan节点/V2ray节点/Singbox节点/Shadowrocket节点/Clash节点/SSR节点免费节点每天更新订阅链接，代理机场推荐">9月14日23M/S|Trojan节点/V2ray节点/Singbox节点/Shadowrocket节点/Clash节点/SSR节点免费节点每天更新订阅链接，代理机场推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/free-clash-subscribe-2026-10-11.htm" title="10月11日20M/S|Shadowrocket节点/Singbox节点/SSR节点/V2ray节点/Clash节点/Trojan节点免费节点每天更新订阅链接，代理机场推荐">10月11日20M/S|Shadowrocket节点/Singbox节点/SSR节点/V2ray节点/Clash节点/Trojan节点免费节点每天更新订阅链接，代理机场推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/clash-windows-2026-9-15.htm" title="9月15日22.6M/S|Shadowrocket节点/V2ray节点/Clash节点/Singbox节点/SSR节点/Trojan节点免费节点每天更新订阅链接，代理机场推荐">9月15日22.6M/S|Shadowrocket节点/V2ray节点/Clash节点/Singbox节点/SSR节点/Trojan节点免费节点每天更新订阅链接，代理机场推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-9-17.htm" title="9月17日21.9M/S|Trojan节点/Singbox节点/Clash节点/SSR节点/V2ray节点/Shadowrocket节点免费节点每天更新订阅链接，代理机场推荐">9月17日21.9M/S|Trojan节点/Singbox节点/Clash节点/SSR节点/V2ray节点/Shadowrocket节点免费节点每天更新订阅链接，代理机场推荐</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-9-28-free-node-subscribe.htm" title="9月28日22.5M/S|Singbox节点/Shadowrocket节点/Trojan节点/V2ray节点/Clash节点/SSR节点免费节点每天更新订阅链接，代理机场推荐">9月28日22.5M/S|Singbox节点/Shadowrocket节点/Trojan节点/V2ray节点/Clash节点/SSR节点免费节点每天更新订阅链接，代理机场推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/node-share-links-2026-9-13.htm" title="9月13日20.8M/S|Clash节点/SSR节点/Singbox节点/Trojan节点/Shadowrocket节点/V2ray节点免费节点每天更新订阅链接，代理机场推荐">9月13日20.8M/S|Clash节点/SSR节点/Singbox节点/Trojan节点/Shadowrocket节点/V2ray节点免费节点每天更新订阅链接，代理机场推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-9-3.htm" title="9月3日19.6M/S|SSR节点/Shadowrocket节点/Clash节点/V2ray节点/Trojan节点/Singbox节点免费节点每天更新订阅链接，代理机场推荐">9月3日19.6M/S|SSR节点/Shadowrocket节点/Clash节点/V2ray节点/Trojan节点/Singbox节点免费节点每天更新订阅链接，代理机场推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-8-free-v2ray.htm" title="10月8日21.4M/S|Shadowrocket节点/Trojan节点/V2ray节点/Singbox节点/SSR节点/Clash节点免费节点每天更新订阅链接，代理机场推荐">10月8日21.4M/S|Shadowrocket节点/Trojan节点/V2ray节点/Singbox节点/SSR节点/Clash节点免费节点每天更新订阅链接，代理机场推荐</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/free-v2ray-subscribe-2026-9-5.htm" title="9月5日20.8M/S|V2ray节点/SSR节点/Trojan节点/Clash节点/Singbox节点/Shadowrocket节点免费节点每天更新订阅链接，代理机场推荐">9月5日20.8M/S|V2ray节点/SSR节点/Trojan节点/Clash节点/Singbox节点/Shadowrocket节点免费节点每天更新订阅链接，代理机场推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-9-18-free-clash.htm" title="9月18日18.4M/S|Trojan节点/SSR节点/Singbox节点/Clash节点/V2ray节点/Shadowrocket节点免费节点每天更新订阅链接，代理机场推荐">9月18日18.4M/S|Trojan节点/SSR节点/Singbox节点/Clash节点/V2ray节点/Shadowrocket节点免费节点每天更新订阅链接，代理机场推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-9-8-clash-node-daily-updates.htm" title="9月8日18.6M/S|Trojan节点/Shadowrocket节点/Clash节点/SSR节点/V2ray节点/Singbox节点免费节点每天更新订阅链接，代理机场推荐">9月8日18.6M/S|Trojan节点/Shadowrocket节点/Clash节点/SSR节点/V2ray节点/Singbox节点免费节点每天更新订阅链接，代理机场推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-9-22-node-share.htm" title="9月22日21.9M/S|V2ray节点/Trojan节点/Singbox节点/Clash节点/SSR节点/Shadowrocket节点免费节点每天更新订阅链接，代理机场推荐">9月22日21.9M/S|V2ray节点/Trojan节点/Singbox节点/Clash节点/SSR节点/Shadowrocket节点免费节点每天更新订阅链接，代理机场推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-v2ray-subscribe-2026-10-5.htm" title="10月5日21.6M/S|SSR节点/V2ray节点/Trojan节点/Clash节点/Singbox节点/Shadowrocket节点免费节点每天更新订阅链接，代理机场推荐">10月5日21.6M/S|SSR节点/V2ray节点/Trojan节点/Clash节点/Singbox节点/Shadowrocket节点免费节点每天更新订阅链接，代理机场推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-9-4-free-clash.htm" title="9月4日19.5M/S|Clash节点/Singbox节点/Shadowrocket节点/SSR节点/Trojan节点/V2ray节点免费节点每天更新订阅链接，代理机场推荐">9月4日19.5M/S|Clash节点/Singbox节点/Shadowrocket节点/SSR节点/Trojan节点/V2ray节点免费节点每天更新订阅链接，代理机场推荐</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-14-clash-node.htm" title="10月14日20.6M/S|V2ray节点/SSR节点/Shadowrocket节点/Clash节点/Trojan节点/Singbox节点免费节点每天更新订阅链接，代理机场推荐">10月14日20.6M/S|V2ray节点/SSR节点/Shadowrocket节点/Clash节点/Trojan节点/Singbox节点免费节点每天更新订阅链接，代理机场推荐</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -428,7 +428,7 @@ A：可关注V2EX、Telegram等社群查看“口碑机场”榜单，选择低�
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
                         <li class="py-2">
-                <h4><span class="badge" style="float: right;">14</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
+                <h4><span class="badge" style="float: right;">21</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
             </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">29</span> <a href="/date/2026-09/" title="2026-09 归档">2026-09</a></h4>
